@@ -1,0 +1,4 @@
+# downloaded data (fetched from the GitHub release by download.sh)
+dataset/**/*.mcap
+dataset/**/*.mcap.tmp
+dataset/**/*_part_*
